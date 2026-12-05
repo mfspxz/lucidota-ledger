@@ -1,0 +1,9 @@
+# Ledger DATA — append-only history, not source. Never tracked here;
+# this repo versions the ledger TOOLING only (see LEDGER-VCS.md).
+/ledger-*.jsonl
+/ledger-*.jsonl.*
+*.sqlite
+/backups/
+__pycache__/
+*.pyc
+ledger.py.v1-bak
